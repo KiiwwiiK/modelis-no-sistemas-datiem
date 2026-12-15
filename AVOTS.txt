@@ -1,0 +1,17 @@
+Datu kopa: machine_downtime.csv (Predicting Industrial Machine Downtime)
+Fails dati/ mapē ir ielikts tieši tāds, kāds lejupielādēts (nemainīts).
+
+Lejupielādes saite (fails GitHub repozitorijā):
+https://github.com/mikel-imaz/projects/blob/HEAD/jupyter-book/notebooks/data/machine_downtime.csv
+Tiešā lejupielādes saite:
+https://raw.githubusercontent.com/mikel-imaz/projects/HEAD/jupyter-book/notebooks/data/machine_downtime.csv
+
+Lejupielādes datums: 14.12.2026.
+
+Izcelsme: datu kopa ir DataCamp izaicinājuma "Predicting Industrial Machine Downtime" dati
+(trīs Makino iekārtas, dienas sensoru rādījumi un atzīme par dīkstāvi).
+Faila kopija atrasta lietotāja mikel-imaz repozitorijā "projects".
+
+Licence: atsevišķa licence pašai datu kopai lejupielādes vietā nav norādīta, tāpēc to
+nevar apgalvot. Repozitorija autora paša darbiem (piezīmju grāmatiņām) ir norādīta
+licence CC BY 4.0, bet tā var neattiekties uz datiem. Dati izmantoti tikai mācību nolūkos.
